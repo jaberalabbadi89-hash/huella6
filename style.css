@@ -1,5 +1,31 @@
 /* Brand Identity & Design Tokens (Inspired by Asociación Huella de Carbono - AHC) */
 :root {
+    /* Refactored Variables */
+    --video-bg-dark: #0f172a;
+    --video-bg-darker: #020617;
+    
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 12px;
+    --spacing-ml: 15px;
+    --spacing-lg: 16px;
+    --spacing-xl: 20px;
+    --spacing-2xl: 24px;
+    --spacing-3xl: 30px;
+    --spacing-4xl: 40px;
+
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    --radius-xl: 10px;
+    --radius-2xl: 12px;
+    --radius-3xl: 14px;
+    --radius-4xl: 16px;
+
+    --fw-semibold: 600;
+    --fw-bold: 700;
+    --fw-extrabold: 800;
+
     --bg-primary: #ffffff;            /* tarjeta/superficie (EcoGestos --card) */
     --bg-secondary: #F4F1E9;          /* fondo crema (EcoGestos --paper) */
     --text-primary: #222A1A;          /* tinta (EcoGestos --ink) */
@@ -73,7 +99,7 @@ body {
 .nav-container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 15px 30px;
+    padding: var(--spacing-ml) var(--spacing-3xl);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -91,7 +117,7 @@ body {
 }
 
 .logo-text {
-    font-weight: 800;
+    font-weight: var(--fw-extrabold);
     font-size: 1.5rem;
     color: var(--accent-green);
     letter-spacing: -0.5px;
@@ -100,13 +126,13 @@ body {
 .nav-links {
     display: flex;
     list-style: none;
-    gap: 30px;
+    gap: var(--spacing-3xl);
 }
 
 .nav-links a {
     color: var(--text-secondary);
     text-decoration: none;
-    font-weight: 600;
+    font-weight: var(--fw-semibold);
     font-size: 1rem;
     transition: color 0.3s ease;
 }
@@ -119,10 +145,10 @@ body {
 /* Language Switcher Styling */
 .lang-switcher {
     display: flex;
-    gap: 4px;
+    gap: var(--spacing-xs);
     background: var(--bg-secondary);
-    padding: 4px;
-    border-radius: 8px;
+    padding: var(--spacing-xs);
+    border-radius: var(--radius-lg);
     border: 1px solid var(--border-card);
 }
 
@@ -130,9 +156,9 @@ body {
     background: transparent;
     color: var(--text-secondary);
     border: none;
-    padding: 6px 12px;
-    border-radius: 6px;
-    font-weight: 700;
+    padding: 6px var(--spacing-md);
+    border-radius: var(--radius-md);
+    font-weight: var(--fw-bold);
     font-size: 0.8rem;
     cursor: pointer;
     transition: all 0.3s ease;
@@ -144,30 +170,30 @@ body {
 
 .lang-btn.active {
     background-color: var(--accent-green);
-    color: #ffffff;
+    color: var(--bg-primary);
     box-shadow: 0 2px 5px rgba(79, 148, 71, 0.25);
 }
 
 /* Main Content Layout */
 .main-content {
     max-width: 1200px;
-    margin: 110px auto 40px;
-    padding: 0 20px;
+    margin: 110px auto var(--spacing-4xl);
+    padding: 0 var(--spacing-xl);
 }
 
 /* Hero Section */
 .hero-section {
     text-align: center;
-    padding: 40px 20px 30px;
+    padding: var(--spacing-4xl) var(--spacing-xl) var(--spacing-3xl);
     background-image: linear-gradient(90deg, rgba(234, 241, 230, 0.5) 0%, rgba(255, 255, 255, 0) 100%);
-    border-radius: 12px;
-    margin-bottom: 40px;
+    border-radius: var(--radius-2xl);
+    margin-bottom: var(--spacing-4xl);
 }
 
 .hero-title {
     font-size: clamp(1.8rem, 6vw, 2.6rem);
-    font-weight: 800;
-    margin-bottom: 15px;
+    font-weight: var(--fw-extrabold);
+    margin-bottom: var(--spacing-ml);
     color: var(--text-primary);
     letter-spacing: -0.5px;
 }
@@ -182,16 +208,16 @@ body {
 
 /* Cards Section */
 .cards-section {
-    margin-top: 40px;
+    margin-top: var(--spacing-4xl);
 }
 
 .section-title {
     font-size: 1.75rem;
-    font-weight: 700;
-    margin-bottom: 30px;
+    font-weight: var(--fw-bold);
+    margin-bottom: var(--spacing-3xl);
     position: relative;
     display: inline-block;
-    padding-bottom: 8px;
+    padding-bottom: var(--spacing-sm);
     color: var(--text-primary);
 }
 
@@ -211,7 +237,7 @@ body {
    custom-style.css). Aquí solo viven los estilos visuales de la tarjeta. */
 .course-card {
     background: var(--card-bg);
-    border-radius: 12px;
+    border-radius: var(--radius-2xl);
     border: 1px solid var(--border-card);
     position: relative;
     overflow: hidden;
@@ -236,12 +262,12 @@ body {
     background-color: var(--accent-green);
     /* Sigue las esquinas redondeadas de la tarjeta: sin "nubs" cuadrados.
        Sin esto la barra recta asoma fuera del radio en las esquinas. */
-    border-top-left-radius: 16px;
-    border-top-right-radius: 16px;
+    border-top-left-radius: var(--spacing-lg);
+    border-top-right-radius: var(--spacing-lg);
 }
 
 .card-content {
-    padding: 30px;
+    padding: var(--spacing-3xl);
     display: flex;
     flex-direction: column;
     height: 100%;
@@ -250,13 +276,13 @@ body {
 .card-icon-container {
     width: 55px;
     height: 55px;
-    border-radius: 10px;
+    border-radius: var(--radius-xl);
     background: var(--accent-green-light);
     border: 1px solid rgba(79, 148, 71, 0.15);
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-bottom: 20px;
+    margin-bottom: var(--spacing-xl);
 }
 
 .card-icon {
@@ -265,11 +291,11 @@ body {
 
 .card-tag {
     font-size: 0.75rem;
-    font-weight: 700;
-    padding: 4px 10px;
-    border-radius: 4px;
+    font-weight: var(--fw-bold);
+    padding: var(--spacing-xs) 10px;
+    border-radius: var(--radius-sm);
     align-self: flex-start;
-    margin-bottom: 12px;
+    margin-bottom: var(--spacing-md);
 }
 
 .tag-high {
@@ -280,15 +306,15 @@ body {
 
 .card-title {
     font-size: 1.25rem;
-    font-weight: 700;
-    margin-bottom: 8px;
+    font-weight: var(--fw-bold);
+    margin-bottom: var(--spacing-sm);
     color: var(--text-primary);
 }
 
 .card-instructor {
     font-size: 0.85rem;
     color: var(--text-secondary);
-    margin-bottom: 15px;
+    margin-bottom: var(--spacing-ml);
 }
 
 .card-description {
@@ -309,21 +335,21 @@ body {
     justify-content: space-between;
     font-size: 0.85rem;
     color: var(--text-secondary);
-    margin-bottom: 8px;
+    margin-bottom: var(--spacing-sm);
 }
 
 .progress-bar-container {
     width: 100%;
     height: 8px;
     background: var(--border-color);
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
     overflow: hidden;
 }
 
 .progress-bar {
     height: 100%;
     background: var(--accent-green);
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
 }
 
 /* Buttons */
@@ -331,10 +357,10 @@ body {
     background: transparent;
     color: var(--accent-green);
     border: 1.5px solid var(--accent-green);
-    border-radius: 6px;
-    padding: 10px 20px;
+    border-radius: var(--radius-md);
+    padding: 10px var(--spacing-xl);
     font-family: var(--font-family);
-    font-weight: 700;
+    font-weight: var(--fw-bold);
     cursor: pointer;
     transition: all 0.3s ease;
     width: 100%;
@@ -343,7 +369,7 @@ body {
 
 .btn-card:hover {
     background-color: var(--accent-green);
-    color: #ffffff;
+    color: var(--bg-primary);
     box-shadow: 0 4px 10px rgba(79, 148, 71, 0.2);
 }
 
@@ -353,10 +379,10 @@ body {
 }
 
 .table-container {
-    background: #ffffff;
-    border-radius: 12px;
+    background: var(--bg-primary);
+    border-radius: var(--radius-2xl);
     border: 1px solid var(--border-card);
-    padding: 20px;
+    padding: var(--spacing-xl);
     overflow-x: auto;
     box-shadow: var(--shadow-natural);
 }
@@ -369,15 +395,15 @@ body {
 }
 
 .backlog-table th {
-    padding: 15px 20px;
-    font-weight: 700;
+    padding: var(--spacing-ml) var(--spacing-xl);
+    font-weight: var(--fw-bold);
     color: var(--text-primary);
     border-bottom: 2px solid var(--border-color);
     background-color: var(--bg-secondary);
 }
 
 .backlog-table td {
-    padding: 15px 20px;
+    padding: var(--spacing-ml) var(--spacing-xl);
     border-bottom: 1px solid var(--border-color);
     color: var(--text-secondary);
 }
@@ -388,7 +414,7 @@ body {
 
 .backlog-table tr:hover td {
     color: var(--text-primary);
-    background: #F4F1E9;
+    background: var(--bg-secondary);
 }
 
 .highlight-row {
@@ -398,21 +424,21 @@ body {
 .badge-type {
     background: var(--bg-secondary);
     color: var(--text-secondary);
-    padding: 4px 10px;
-    border-radius: 4px;
+    padding: var(--spacing-xs) 10px;
+    border-radius: var(--radius-sm);
     font-size: 0.8rem;
     border: 1px solid var(--border-color);
 }
 
 .priority {
     font-size: 0.85rem;
-    font-weight: 600;
+    font-weight: var(--fw-semibold);
 }
 
 .status {
     font-size: 0.8rem;
-    padding: 4px 10px;
-    border-radius: 4px;
+    padding: var(--spacing-xs) 10px;
+    border-radius: var(--radius-sm);
     display: inline-block;
 }
 
@@ -442,19 +468,19 @@ body {
     display: none;
     justify-content: center;
     align-items: center;
-    padding: 20px;
+    padding: var(--spacing-xl);
 }
 
 .modal-card {
-    background: #ffffff;
+    background: var(--bg-primary);
     border: 1px solid var(--border-card);
-    border-radius: 16px;
+    border-radius: var(--radius-4xl);
     width: 100%;
     max-width: 650px;
     max-height: 80vh;
     overflow-y: auto;
     position: relative;
-    padding: 40px;
+    padding: var(--spacing-4xl);
     box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
     animation: scaleUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -472,8 +498,8 @@ body {
 
 .modal-close {
     position: absolute;
-    top: 20px;
-    right: 20px;
+    top: var(--spacing-xl);
+    right: var(--spacing-xl);
     background: transparent;
     border: none;
     color: var(--text-secondary);
@@ -489,7 +515,7 @@ body {
 .modal-header {
     margin-bottom: 25px;
     border-bottom: 1px solid var(--border-color);
-    padding-bottom: 15px;
+    padding-bottom: var(--spacing-ml);
 }
 
 .modal-tag {
@@ -497,16 +523,16 @@ body {
     color: var(--accent-green);
     border: 1px solid rgba(79, 148, 71, 0.2);
     font-size: 0.8rem;
-    font-weight: 700;
-    padding: 4px 12px;
-    border-radius: 4px;
+    font-weight: var(--fw-bold);
+    padding: var(--spacing-xs) var(--spacing-md);
+    border-radius: var(--radius-sm);
     display: inline-block;
     margin-bottom: 10px;
 }
 
 .modal-title {
     font-size: 1.5rem;
-    font-weight: 800;
+    font-weight: var(--fw-extrabold);
     color: var(--text-primary);
 }
 
@@ -517,25 +543,25 @@ body {
 
 .modal-body h4 {
     color: var(--text-primary);
-    margin: 20px 0 10px;
+    margin: var(--spacing-xl) 0 10px;
     font-size: 1.1rem;
-    font-weight: 700;
+    font-weight: var(--fw-bold);
 }
 
 .modal-body ul,
 .modal-body ol {
     margin-inline-start: 25px;
-    margin-bottom: 15px;
+    margin-bottom: var(--spacing-ml);
 }
 
 .modal-body li {
-    margin-bottom: 8px;
+    margin-bottom: var(--spacing-sm);
 }
 
 .modal-body table {
     width: 100%;
     border-collapse: collapse;
-    margin: 20px 0;
+    margin: var(--spacing-xl) 0;
 }
 
 .modal-body th,

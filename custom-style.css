@@ -56,7 +56,7 @@
 .ahc-header__container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 15px 24px;
+    padding: var(--spacing-ml) var(--spacing-2xl);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -66,7 +66,7 @@
     display: flex;
     align-items: center;
     text-decoration: none;
-    font-weight: 800;
+    font-weight: var(--fw-extrabold);
     font-size: 1.4rem;
     color: var(--ahc-color-primary-green);
     transition: var(--ahc-transition-smooth);
@@ -79,7 +79,7 @@
 .ahc-header__nav-list {
     display: flex;
     list-style: none;
-    gap: 24px;
+    gap: var(--spacing-2xl);
     margin: 0;
     padding: 0;
 }
@@ -87,10 +87,10 @@
 .ahc-header__nav-link {
     color: var(--ahc-color-dark);
     text-decoration: none;
-    font-weight: 600;
+    font-weight: var(--fw-semibold);
     font-size: 0.95rem;
-    padding: 8px 12px;
-    border-radius: 6px;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--radius-md);
     transition: var(--ahc-transition-smooth);
 }
 
@@ -108,20 +108,20 @@
     /* Rejilla uniforme auto-ajustable: tarjetas iguales que se reflowan solas,
        sin huecos ni tarjetas medio vacías (homogéneo con EcoGestos). */
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 20px;
+    gap: var(--spacing-xl);
     width: 100%;
     max-width: 1200px;
-    margin: 40px auto;
-    padding: 0 24px;
+    margin: var(--spacing-4xl) auto;
+    padding: 0 var(--spacing-2xl);
     align-items: stretch;
 }
 
 /* Base Bento Card */
 .ahc-bento-card {
-    background: #ffffff;
+    background: var(--bg-primary);
     border: 1px solid rgba(226, 232, 240, 0.8);
-    border-radius: 16px;
-    padding: 24px;
+    border-radius: var(--radius-4xl);
+    padding: var(--spacing-2xl);
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     position: relative;
@@ -149,16 +149,16 @@
    completo (no por una franja lateral, que se veía pesada y desalineada
    con la barra superior). */
 .ahc-bento-card--highlight {
-    background: linear-gradient(135deg, #EAF1E6 0%, #ffffff 100%);
+    background: linear-gradient(135deg, var(--accent-green-light) 0%, var(--bg-primary) 100%);
     border-color: rgba(79, 148, 71, 0.35);
 }
 
 /* Card internal content structure */
 .ahc-bento-card__title {
     font-size: 1.25rem;
-    font-weight: 700;
+    font-weight: var(--fw-bold);
     color: var(--ahc-color-dark);
-    margin-bottom: 8px;
+    margin-bottom: var(--spacing-sm);
 }
 
 .ahc-bento-card__desc {
@@ -172,8 +172,8 @@
    ajustamos el espaciado y los márgenes laterales en pantallas pequeñas. */
 @media (max-width: 640px) {
     .ahc-bento {
-        gap: 16px;
-        padding: 0 16px;
+        gap: var(--spacing-lg);
+        padding: 0 var(--spacing-lg);
     }
 }
 
@@ -187,8 +187,8 @@
     .nav-container,
     .ahc-header__container {
         flex-wrap: wrap;
-        row-gap: 8px;
-        padding: 10px 16px;
+        row-gap: var(--spacing-sm);
+        padding: 10px var(--spacing-lg);
     }
 
     .logo-text,
@@ -263,9 +263,9 @@
 .edwiser-course-card,
 .coursebox,
 .coc-course-item {
-    background: #ffffff !important;
+    background: var(--bg-primary) !important;
     border: 1px solid rgba(226, 232, 240, 0.8) !important;
-    border-radius: 14px !important;
+    border-radius: var(--radius-3xl) !important;
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02) !important;
     transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), 
                 box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1), 
@@ -311,10 +311,10 @@ a:hover,
 .edwiser-primary-btn {
     background-color: var(--ahc-color-primary-green) !important;
     border-color: var(--ahc-color-primary-green) !important;
-    color: #ffffff !important;
-    border-radius: 6px !important;
-    font-weight: 700 !important;
-    padding: 10px 20px !important;
+    color: var(--bg-primary) !important;
+    border-radius: var(--radius-md) !important;
+    font-weight: var(--fw-bold) !important;
+    padding: 10px var(--spacing-xl) !important;
     transition: var(--ahc-transition-smooth) !important;
 }
 
@@ -391,7 +391,7 @@ dialog.modal-overlay::backdrop {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: var(--spacing-xl);
     margin-top: 25px;
     width: 100%;
 }
@@ -429,8 +429,8 @@ dialog.modal-overlay::backdrop {
     height: 100%;
     -webkit-backface-visibility: hidden;
     backface-visibility: hidden;
-    border-radius: 16px;
-    padding: 24px;
+    border-radius: var(--radius-4xl);
+    padding: var(--spacing-2xl);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -441,12 +441,12 @@ dialog.modal-overlay::backdrop {
 }
 
 .ahc-dialog-card__front {
-    background: linear-gradient(135deg, #ffffff 0%, #EAF1E6 100%);
+    background: linear-gradient(135deg, var(--bg-primary) 0%, var(--accent-green-light) 100%);
     color: var(--ahc-color-dark);
 }
 
 .ahc-dialog-card__back {
-    background: linear-gradient(135deg, #ffffff 0%, #E7EFE0 100%);
+    background: linear-gradient(135deg, var(--bg-primary) 0%, #E7EFE0 100%);
     color: var(--ahc-color-dark);
     transform: rotateY(180deg);
 }
@@ -457,7 +457,7 @@ dialog.modal-overlay::backdrop {
 
 .ahc-dialog-card__text {
     font-size: 1.15rem;
-    font-weight: 700;
+    font-weight: var(--fw-bold);
     line-height: 1.5;
     color: var(--ahc-color-dark);
     flex-grow: 1;
@@ -468,11 +468,11 @@ dialog.modal-overlay::backdrop {
 }
 
 .ahc-dialog-card__btn-flip {
-    padding: 8px 16px;
+    padding: var(--spacing-sm) var(--spacing-lg);
     font-size: 0.85rem;
     max-width: 140px;
     background-color: var(--ahc-color-primary-green) !important;
-    color: #ffffff !important;
+    color: var(--bg-primary) !important;
     border-color: var(--ahc-color-primary-green) !important;
 }
 
@@ -482,20 +482,20 @@ dialog.modal-overlay::backdrop {
     justify-content: space-between;
     width: 100%;
     max-width: 420px;
-    gap: 15px;
+    gap: var(--spacing-ml);
 }
 
 .ahc-dialog-deck__btn {
-    padding: 8px 20px;
+    padding: var(--spacing-sm) var(--spacing-xl);
     font-size: 0.9rem;
-    border-radius: 8px;
+    border-radius: var(--radius-lg);
     cursor: pointer;
     flex: 1;
     max-width: 130px;
 }
 
 .ahc-dialog-deck__progress {
-    font-weight: 700;
+    font-weight: var(--fw-bold);
     color: var(--ahc-color-dark);
     font-size: 0.95rem;
     user-select: none;
@@ -508,8 +508,8 @@ dialog.modal-overlay::backdrop {
     display: flex;
     flex-direction: column;
     width: 100%;
-    gap: 20px;
-    margin-top: 20px;
+    gap: var(--spacing-xl);
+    margin-top: var(--spacing-xl);
 }
 
 /* Panel of draggable elements */
@@ -517,22 +517,22 @@ dialog.modal-overlay::backdrop {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    padding: 15px;
-    background: #F4F1E9;
+    padding: var(--spacing-ml);
+    background: var(--bg-secondary);
     border: 1px dashed var(--ahc-border-card);
-    border-radius: 12px;
+    border-radius: var(--radius-2xl);
     min-height: 90px;
     justify-content: center;
     align-items: center;
 }
 
 .ahc-draggable {
-    background: #ffffff;
+    background: var(--bg-primary);
     border: 1.5px solid var(--ahc-border-card);
-    border-radius: 8px;
-    padding: 8px 14px;
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-sm) 14px;
     font-size: 0.82rem;
-    font-weight: 600;
+    font-weight: var(--fw-semibold);
     cursor: grab;
     user-select: none;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
@@ -551,22 +551,22 @@ dialog.modal-overlay::backdrop {
 
 /* Correct / Incorrect Feedback Modifiers */
 .ahc-draggable--correct {
-    border-color: #4F9447 !important;
-    background-color: #EAF1E6 !important;
-    color: #2F6D36 !important;
+    border-color: var(--accent-green) !important;
+    background-color: var(--accent-green-light) !important;
+    color: var(--accent-green-hover) !important;
 }
 
 .ahc-draggable--incorrect {
-    border-color: #9B4D39 !important;
+    border-color: var(--tag-high) !important;
     background-color: rgba(155, 77, 57, 0.06) !important;
-    color: #9B4D39 !important;
+    color: var(--tag-high) !important;
 }
 
 /* Dropzones panel layout */
 .ahc-drag-drop__dropzones {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
+    gap: var(--spacing-ml);
 }
 
 @media (max-width: 768px) {
@@ -576,10 +576,10 @@ dialog.modal-overlay::backdrop {
 }
 
 .ahc-dropzone {
-    background: #ffffff;
+    background: var(--bg-primary);
     border: 2px dashed var(--ahc-border-card);
-    border-radius: 12px;
-    padding: 15px;
+    border-radius: var(--radius-2xl);
+    padding: var(--spacing-ml);
     min-height: 180px;
     display: flex;
     flex-direction: column;
@@ -588,12 +588,12 @@ dialog.modal-overlay::backdrop {
 
 .ahc-dropzone--over {
     border-color: var(--ahc-color-primary-green);
-    background-color: #EAF1E6;
+    background-color: var(--accent-green-light);
 }
 
 .ahc-dropzone__title {
     font-size: 0.9rem;
-    font-weight: 700;
+    font-weight: var(--fw-bold);
     color: var(--ahc-color-dark);
     margin-bottom: 5px;
     text-align: center;
@@ -602,7 +602,7 @@ dialog.modal-overlay::backdrop {
 .ahc-dropzone__subtitle {
     font-size: 0.75rem;
     color: var(--ahc-text-muted);
-    margin-bottom: 12px;
+    margin-bottom: var(--spacing-md);
     text-align: center;
     line-height: 1.3;
 }
@@ -610,7 +610,7 @@ dialog.modal-overlay::backdrop {
 .ahc-dropzone__list {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: var(--spacing-sm);
     flex-grow: 1;
     min-height: 100px;
     justify-content: flex-start;
@@ -621,13 +621,13 @@ dialog.modal-overlay::backdrop {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 15px;
+    gap: var(--spacing-ml);
     margin-top: 10px;
     width: 100%;
 }
 
 .ahc-drag-drop__score {
-    font-weight: 700;
+    font-weight: var(--fw-bold);
     color: var(--ahc-color-dark);
     font-size: 0.95rem;
 }
@@ -640,9 +640,9 @@ dialog.modal-overlay::backdrop {
     flex-direction: column;
     width: 100%;
     max-width: 580px;
-    margin: 20px auto 10px;
-    background: #0f172a;
-    border-radius: 16px;
+    margin: var(--spacing-xl) auto 10px;
+    background: var(--video-bg-dark);
+    border-radius: var(--radius-4xl);
     overflow: hidden;
     border: 1px solid rgba(255, 255, 255, 0.1);
     box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
@@ -652,7 +652,7 @@ dialog.modal-overlay::backdrop {
     position: relative;
     width: 100%;
     height: 280px;
-    background: #020617;
+    background: var(--video-bg-darker);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -665,9 +665,9 @@ dialog.modal-overlay::backdrop {
 }
 
 @keyframes red-flash {
-    0% { background-color: #020617; }
+    0% { background-color: var(--video-bg-darker); }
     30% { background-color: rgba(239, 68, 68, 0.6); }
-    100% { background-color: #020617; }
+    100% { background-color: var(--video-bg-darker); }
 }
 
 .ahc-player__video-mock {
@@ -690,28 +690,28 @@ dialog.modal-overlay::backdrop {
 
 .ahc-player__time-overlay {
     position: absolute;
-    bottom: 15px;
-    left: 15px;
-    color: #ffffff;
+    bottom: var(--spacing-ml);
+    left: var(--spacing-ml);
+    color: var(--bg-primary);
     font-family: monospace;
     font-size: 0.95rem;
     background: rgba(0, 0, 0, 0.6);
-    padding: 2px 8px;
-    border-radius: 4px;
+    padding: 2px var(--spacing-sm);
+    border-radius: var(--radius-sm);
 }
 
 .ahc-player__scene-label {
     position: absolute;
-    top: 15px;
-    left: 15px;
+    top: var(--spacing-ml);
+    left: var(--spacing-ml);
     color: rgba(255, 255, 255, 0.85);
     font-size: 0.85rem;
-    font-weight: 700;
+    font-weight: var(--fw-bold);
     letter-spacing: 0.5px;
     background: rgba(79, 148, 71, 0.25);
     border: 1px solid rgba(79, 148, 71, 0.4);
-    padding: 4px 10px;
-    border-radius: 6px;
+    padding: var(--spacing-xs) 10px;
+    border-radius: var(--radius-md);
 }
 
 /* Glassmorphism Interactive Question Overlay */
@@ -727,7 +727,7 @@ dialog.modal-overlay::backdrop {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px;
+    padding: var(--spacing-xl);
     z-index: 10;
     /* Si la pregunta no cabe en la altura del reproductor (móvil), permite
        desplazar en vez de desbordar sobre los controles. */
@@ -746,8 +746,8 @@ dialog.modal-overlay::backdrop {
 .ahc-player__question-card {
     background: rgba(255, 255, 255, 0.08);
     border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 12px;
-    padding: 20px;
+    border-radius: var(--radius-2xl);
+    padding: var(--spacing-xl);
     width: 100%;
     max-width: 440px;
     text-align: center;
@@ -755,10 +755,10 @@ dialog.modal-overlay::backdrop {
 }
 
 .ahc-player__question-title {
-    color: #ffffff;
-    font-weight: 700;
+    color: var(--bg-primary);
+    font-weight: var(--fw-bold);
     font-size: 1.05rem;
-    margin-bottom: 15px;
+    margin-bottom: var(--spacing-ml);
     line-height: 1.4;
 }
 
@@ -772,11 +772,11 @@ dialog.modal-overlay::backdrop {
 .ahc-player__option-btn {
     background: rgba(255, 255, 255, 0.1);
     border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 8px;
-    color: #ffffff;
-    padding: 8px 16px;
+    border-radius: var(--radius-lg);
+    color: var(--bg-primary);
+    padding: var(--spacing-sm) var(--spacing-lg);
     font-size: 0.85rem;
-    font-weight: 600;
+    font-weight: var(--fw-semibold);
     cursor: pointer;
     text-align: center;
     transition: all 0.25s ease;
@@ -799,9 +799,9 @@ dialog.modal-overlay::backdrop {
     flex-grow: 1;
     background: rgba(255, 255, 255, 0.1);
     border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 8px;
-    color: #ffffff;
-    padding: 8px 14px;
+    border-radius: var(--radius-lg);
+    color: var(--bg-primary);
+    padding: var(--spacing-sm) 14px;
     font-size: 0.85rem;
     outline: none;
 }
@@ -814,19 +814,19 @@ dialog.modal-overlay::backdrop {
 .ahc-player__controls {
     display: flex;
     align-items: center;
-    background: #0f172a;
-    padding: 12px 20px;
-    gap: 15px;
+    background: var(--video-bg-dark);
+    padding: var(--spacing-md) var(--spacing-xl);
+    gap: var(--spacing-ml);
 }
 
 .ahc-player__btn-play {
     padding: 6px 14px !important;
     font-size: 0.8rem !important;
-    border-radius: 6px !important;
+    border-radius: var(--radius-md) !important;
     max-width: 70px;
     background: var(--ahc-color-primary-green) !important;
     border-color: var(--ahc-color-primary-green) !important;
-    color: #ffffff !important;
+    color: var(--bg-primary) !important;
 }
 
 .ahc-player__timeline {
@@ -857,8 +857,8 @@ dialog.modal-overlay::backdrop {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 15px;
-    margin-top: 15px;
+    gap: var(--spacing-ml);
+    margin-top: var(--spacing-ml);
     width: 100%;
 }
 
@@ -866,11 +866,11 @@ dialog.modal-overlay::backdrop {
     position: relative;
     width: 100%;
     max-width: 680px;
-    border-radius: 16px;
+    border-radius: var(--radius-4xl);
     overflow: visible;
     box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
     border: 1px solid rgba(226, 232, 240, 0.8);
-    background-color: #F4F1E9;
+    background-color: var(--bg-secondary);
 }
 
 .ahc-hotspots__image {
@@ -905,9 +905,9 @@ dialog.modal-overlay::backdrop {
     width: 100%;
     height: 100%;
     border-radius: 50%;
-    border: 2px solid #ffffff;
+    border: 2px solid var(--bg-primary);
     background-color: var(--ahc-color-primary-green);
-    color: #ffffff;
+    color: var(--bg-primary);
     font-size: 1.1rem;
     display: flex;
     align-items: center;
@@ -969,8 +969,8 @@ dialog.modal-overlay::backdrop {
     width: 250px;
     background: rgba(255, 255, 255, 0.95);
     border: 1px solid rgba(226, 232, 240, 0.9);
-    border-radius: 12px;
-    padding: 12px 14px;
+    border-radius: var(--radius-2xl);
+    padding: var(--spacing-md) 14px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
     z-index: 100;
     opacity: 0;
@@ -999,7 +999,7 @@ dialog.modal-overlay::backdrop {
 
 .ahc-hotspot__tooltip-title {
     font-size: 0.92rem;
-    font-weight: 700;
+    font-weight: var(--fw-bold);
     color: var(--ahc-color-dark);
     margin-bottom: 5px;
     border-bottom: 1.5px solid rgba(79, 148, 71, 0.15);
@@ -1017,7 +1017,7 @@ dialog.modal-overlay::backdrop {
 
 /* Directional Modifiers with slide animations */
 .ahc-hotspot__tooltip--top {
-    bottom: calc(100% + 12px);
+    bottom: calc(100% + var(--spacing-md));
     left: 50%;
     transform: translateX(-50%) translateY(8px);
 }
@@ -1026,7 +1026,7 @@ dialog.modal-overlay::backdrop {
 }
 
 .ahc-hotspot__tooltip--bottom {
-    top: calc(100% + 12px);
+    top: calc(100% + var(--spacing-md));
     left: 50%;
     transform: translateX(-50%) translateY(-8px);
 }
@@ -1035,7 +1035,7 @@ dialog.modal-overlay::backdrop {
 }
 
 .ahc-hotspot__tooltip--left {
-    right: calc(100% + 12px);
+    right: calc(100% + var(--spacing-md));
     top: 50%;
     transform: translateY(-50%) translateX(8px);
 }
@@ -1044,7 +1044,7 @@ dialog.modal-overlay::backdrop {
 }
 
 .ahc-hotspot__tooltip--right {
-    left: calc(100% + 12px);
+    left: calc(100% + var(--spacing-md));
     top: 50%;
     transform: translateY(-50%) translateX(-8px);
 }
@@ -1057,7 +1057,7 @@ dialog.modal-overlay::backdrop {
 @media (max-width: 640px) {
     /* Más ancho útil dentro del modal */
     .modal-card {
-        padding: 24px 18px;
+        padding: var(--spacing-2xl) 18px;
     }
 
     .ahc-hotspot__tooltip {
@@ -1178,14 +1178,14 @@ h1, h2, h3 {
 }
 .ahc-truefalse__statement {
     font-size: 1.05rem;
-    font-weight: 600;
+    font-weight: var(--fw-semibold);
     line-height: 1.5;
     color: var(--ahc-color-dark);
     text-align: center;
-    background: linear-gradient(135deg, #ffffff 0%, var(--ahc-tint) 100%);
+    background: linear-gradient(135deg, var(--bg-primary) 0%, var(--ahc-tint) 100%);
     border: 1px solid var(--ahc-border-card);
-    border-radius: 14px;
-    padding: 20px;
+    border-radius: var(--radius-3xl);
+    padding: var(--spacing-xl);
 }
 .ahc-truefalse__options {
     display: flex;
@@ -1195,13 +1195,13 @@ h1, h2, h3 {
 }
 .ahc-truefalse__btn {
     flex: 1;
-    padding: 12px 16px;
+    padding: var(--spacing-md) var(--spacing-lg);
     font-family: inherit;
     font-size: 1rem;
-    font-weight: 700;
-    border-radius: 10px;
+    font-weight: var(--fw-bold);
+    border-radius: var(--radius-xl);
     border: 1.5px solid var(--ahc-border-card);
-    background: #ffffff;
+    background: var(--bg-primary);
     color: var(--ahc-color-dark);
     cursor: pointer;
     transition: all 0.2s ease;
@@ -1212,14 +1212,14 @@ h1, h2, h3 {
 }
 .ahc-truefalse__btn:disabled { cursor: default; }
 .ahc-truefalse__btn--correct {
-    border-color: #4F9447 !important;
-    background: #EAF1E6 !important;
-    color: #2F6D36 !important;
+    border-color: var(--accent-green) !important;
+    background: var(--accent-green-light) !important;
+    color: var(--accent-green-hover) !important;
 }
 .ahc-truefalse__btn--incorrect {
-    border-color: #9B4D39 !important;
+    border-color: var(--tag-high) !important;
     background: rgba(155, 77, 57, 0.06) !important;
-    color: #9B4D39 !important;
+    color: var(--tag-high) !important;
 }
 .ahc-truefalse__feedback {
     font-size: 0.9rem;
@@ -1229,8 +1229,8 @@ h1, h2, h3 {
     padding: 0 10px;
     min-height: 1.2em;
 }
-.ahc-truefalse__feedback--ok { color: #2F6D36; font-weight: 600; }
-.ahc-truefalse__feedback--ko { color: #9B4D39; font-weight: 600; }
+.ahc-truefalse__feedback--ok { color: var(--accent-green-hover); font-weight: var(--fw-semibold); }
+.ahc-truefalse__feedback--ko { color: var(--tag-high); font-weight: var(--fw-semibold); }
 .ahc-truefalse__retry { max-width: 160px; }
 
 /* ==========================================================================
@@ -1239,21 +1239,21 @@ h1, h2, h3 {
 .ahc-find__grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
-    gap: 12px;
+    gap: var(--spacing-md);
     margin-top: 6px;
 }
 .ahc-find__item {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
-    padding: 16px 10px;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-lg) 10px;
     border: 1.5px solid var(--ahc-border-card);
-    border-radius: 14px;
-    background: #ffffff;
+    border-radius: var(--radius-3xl);
+    background: var(--bg-primary);
     font-family: inherit;
     font-size: 0.85rem;
-    font-weight: 600;
+    font-weight: var(--fw-semibold);
     color: var(--ahc-color-dark);
     cursor: pointer;
     transition: all 0.2s ease;
@@ -1265,13 +1265,13 @@ h1, h2, h3 {
 }
 .ahc-find__icon { font-size: 2rem; }
 .ahc-find__item--correct {
-    border-color: #4F9447 !important;
-    background: #EAF1E6 !important;
-    color: #2F6D36 !important;
+    border-color: var(--accent-green) !important;
+    background: var(--accent-green-light) !important;
+    color: var(--accent-green-hover) !important;
     cursor: default;
 }
 .ahc-find__item--incorrect {
-    border-color: #9B4D39 !important;
+    border-color: var(--tag-high) !important;
     background: rgba(155, 77, 57, 0.08) !important;
     animation: ahc-shake 0.4s;
 }
@@ -1281,11 +1281,11 @@ h1, h2, h3 {
     75% { transform: translateX(5px); }
 }
 .ahc-find__feedback { min-height: 1.2em; font-size: 0.88rem; text-align: center; margin-top: 14px; }
-.ahc-find__feedback--ok { color: #2F6D36; font-weight: 600; }
-.ahc-find__feedback--ko { color: #9B4D39; font-weight: 600; }
+.ahc-find__feedback--ok { color: var(--accent-green-hover); font-weight: var(--fw-semibold); }
+.ahc-find__feedback--ko { color: var(--tag-high); font-weight: var(--fw-semibold); }
 .ahc-find__actions { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-top: 14px; }
 .ahc-find__actions .btn-card { max-width: 130px; }
-.ahc-find__score { font-weight: 700; color: var(--ahc-color-dark); }
+.ahc-find__score { font-weight: var(--fw-bold); color: var(--ahc-color-dark); }
 
 /* ==========================================================================
    DRAG THE WORDS (OA-08)
@@ -1293,11 +1293,11 @@ h1, h2, h3 {
 .ahc-dragwords__bank {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: var(--spacing-sm);
     padding: 14px;
     background: var(--ahc-paper);
     border: 1px dashed var(--ahc-border-card);
-    border-radius: 12px;
+    border-radius: var(--radius-2xl);
     min-height: 54px;
     justify-content: center;
     align-items: center;
@@ -1305,12 +1305,12 @@ h1, h2, h3 {
 }
 .ahc-dragword {
     display: inline-block;
-    background: #ffffff;
+    background: var(--bg-primary);
     border: 1.5px solid var(--ahc-border-card);
-    border-radius: 8px;
-    padding: 6px 12px;
+    border-radius: var(--radius-lg);
+    padding: 6px var(--spacing-md);
     font-size: 0.85rem;
-    font-weight: 600;
+    font-weight: var(--fw-semibold);
     color: var(--ahc-color-dark);
     cursor: grab;
     user-select: none;
@@ -1318,8 +1318,8 @@ h1, h2, h3 {
 }
 .ahc-dragword:active { cursor: grabbing; }
 .ahc-dragword--dragging { opacity: 0.4; }
-.ahc-dragword--correct { border-color: #4F9447; background: #EAF1E6; color: #2F6D36; }
-.ahc-dragword--incorrect { border-color: #9B4D39; background: rgba(155, 77, 57, 0.06); color: #9B4D39; }
+.ahc-dragword--correct { border-color: var(--accent-green); background: var(--accent-green-light); color: var(--accent-green-hover); }
+.ahc-dragword--incorrect { border-color: var(--tag-high); background: rgba(155, 77, 57, 0.06); color: var(--tag-high); }
 .ahc-dragwords__text { font-size: 1rem; line-height: 2.3; color: var(--ahc-color-dark); }
 .ahc-dragwords__blank {
     display: inline-block;
@@ -1330,13 +1330,13 @@ h1, h2, h3 {
     padding: 2px 6px;
     border-bottom: 2px dashed var(--ahc-color-primary-green);
     background: var(--ahc-tint);
-    border-radius: 4px 4px 0 0;
+    border-radius: var(--radius-sm) var(--radius-sm) 0 0;
     text-align: center;
 }
 .ahc-dragwords__blank--over { background: #cfe4c6; }
 .ahc-dragwords__actions { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-top: 18px; }
 .ahc-dragwords__actions .btn-card { max-width: 130px; }
-.ahc-dragwords__score { font-weight: 700; color: var(--ahc-color-dark); font-size: 0.95rem; }
+.ahc-dragwords__score { font-weight: var(--fw-bold); color: var(--ahc-color-dark); font-size: 0.95rem; }
 
 /* ==========================================================================
    ACCORDION (OA-09)
@@ -1344,9 +1344,9 @@ h1, h2, h3 {
 .ahc-accordion { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; }
 .ahc-accordion__item {
     border: 1px solid var(--ahc-border-card);
-    border-radius: 12px;
+    border-radius: var(--radius-2xl);
     overflow: hidden;
-    background: #ffffff;
+    background: var(--bg-primary);
 }
 .ahc-accordion__header {
     width: 100%;
@@ -1355,11 +1355,11 @@ h1, h2, h3 {
     align-items: center;
     gap: 10px;
     padding: 14px 18px;
-    background: #ffffff;
+    background: var(--bg-primary);
     border: none;
     font-family: inherit;
     font-size: 0.98rem;
-    font-weight: 700;
+    font-weight: var(--fw-bold);
     color: var(--ahc-color-dark);
     cursor: pointer;
     text-align: left;
@@ -1374,35 +1374,35 @@ h1, h2, h3 {
     transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1);
 }
 .ahc-accordion__item--open .ahc-accordion__panel { max-height: 240px; }
-.ahc-accordion__inner { padding: 0 18px 16px; font-size: 0.9rem; line-height: 1.6; color: var(--ahc-text-muted); }
+.ahc-accordion__inner { padding: 0 18px var(--spacing-lg); font-size: 0.9rem; line-height: 1.6; color: var(--ahc-text-muted); }
 
 /* ==========================================================================
    QUESTION SET (OA-10)
    ========================================================================== */
 .ahc-quizset { margin-top: 6px; }
-.ahc-quizset__progress { font-size: 0.85rem; font-weight: 700; color: var(--ahc-color-primary-green); margin-bottom: 12px; }
-.ahc-quizset__question { font-size: 1.05rem; font-weight: 600; line-height: 1.5; color: var(--ahc-color-dark); margin-bottom: 16px; }
+.ahc-quizset__progress { font-size: 0.85rem; font-weight: var(--fw-bold); color: var(--ahc-color-primary-green); margin-bottom: var(--spacing-md); }
+.ahc-quizset__question { font-size: 1.05rem; font-weight: var(--fw-semibold); line-height: 1.5; color: var(--ahc-color-dark); margin-bottom: var(--spacing-lg); }
 .ahc-quizset__options { display: flex; flex-direction: column; gap: 10px; }
 .ahc-quizset__opt {
-    padding: 12px 16px;
+    padding: var(--spacing-md) var(--spacing-lg);
     border: 1.5px solid var(--ahc-border-card);
-    border-radius: 10px;
-    background: #ffffff;
+    border-radius: var(--radius-xl);
+    background: var(--bg-primary);
     font-family: inherit;
     font-size: 0.92rem;
-    font-weight: 600;
+    font-weight: var(--fw-semibold);
     color: var(--ahc-color-dark);
     cursor: pointer;
     text-align: left;
     transition: all 0.2s ease;
 }
 .ahc-quizset__opt:hover:not(:disabled) { border-color: var(--ahc-color-primary-green); background: var(--ahc-tint); }
-.ahc-quizset__opt--correct { border-color: #4F9447 !important; background: #EAF1E6 !important; color: #2F6D36 !important; }
-.ahc-quizset__opt--incorrect { border-color: #9B4D39 !important; background: rgba(155, 77, 57, 0.06) !important; color: #9B4D39 !important; }
-.ahc-quizset__result { text-align: center; padding: 20px 10px; }
+.ahc-quizset__opt--correct { border-color: var(--accent-green) !important; background: var(--accent-green-light) !important; color: var(--accent-green-hover) !important; }
+.ahc-quizset__opt--incorrect { border-color: var(--tag-high) !important; background: rgba(155, 77, 57, 0.06) !important; color: var(--tag-high) !important; }
+.ahc-quizset__result { text-align: center; padding: var(--spacing-xl) 10px; }
 .ahc-quizset__result-icon { font-size: 3rem; }
-.ahc-quizset__result-score { font-size: 2rem; font-weight: 800; color: var(--ahc-color-dark); margin: 8px 0; }
+.ahc-quizset__result-score { font-size: 2rem; font-weight: var(--fw-extrabold); color: var(--ahc-color-dark); margin: var(--spacing-sm) 0; }
 .ahc-quizset__result-msg { font-size: 0.95rem; color: var(--ahc-text-muted); margin-bottom: 18px; line-height: 1.5; }
-.ahc-quizset__result--pass .ahc-quizset__result-score { color: #2F6D36; }
-.ahc-quizset__result--fail .ahc-quizset__result-score { color: #9B4D39; }
+.ahc-quizset__result--pass .ahc-quizset__result-score { color: var(--accent-green-hover); }
+.ahc-quizset__result--fail .ahc-quizset__result-score { color: var(--tag-high); }
 .ahc-quizset__result .btn-card { max-width: 160px; margin: 0 auto; }

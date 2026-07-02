@@ -20,13 +20,13 @@
 .h5p-interactive-video-cta-button,
 .h5p-video-action-button,
 .h5p-joubelui-score-bar-button {
-    background: #4F9447 !important;
-    color: #ffffff !important;
+    background: var(--accent-green) !important;
+    color: var(--bg-primary) !important;
     border: none !important;
-    border-radius: 8px !important;
-    font-weight: 700 !important;
+    border-radius: var(--radius-lg) !important;
+    font-weight: var(--fw-bold) !important;
     font-size: 0.9rem !important;
-    padding: 8px 18px !important;
+    padding: var(--spacing-sm) 18px !important;
     box-shadow: 0 4px 6px rgba(79, 148, 71, 0.15) !important;
     text-shadow: none !important;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
@@ -40,7 +40,7 @@
 .h5p-interactive-video-cta-button:hover,
 .h5p-video-action-button:hover,
 .h5p-joubelui-score-bar-button:hover {
-    background: #2F6D36 !important;
+    background: var(--accent-green-hover) !important;
     box-shadow: 0 6px 15px rgba(79, 148, 71, 0.3) !important;
     transform: translateY(-1px) !important;
 }
@@ -52,71 +52,71 @@
 
 /* 3. Dialog Cards Styles Customization */
 .h5p-dialogcards .h5p-card-wrapper {
-    background: linear-gradient(135deg, #ffffff 0%, #EAF1E6 100%) !important;
+    background: linear-gradient(135deg, var(--bg-primary) 0%, var(--accent-green-light) 100%) !important;
     border: 1px solid rgba(79, 148, 71, 0.2) !important;
-    border-radius: 16px !important;
+    border-radius: var(--radius-4xl) !important;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04) !important;
 }
 
 .h5p-dialogcards .h5p-card-turn-button {
-    background: #4F9447 !important;
-    color: #ffffff !important;
-    border-radius: 8px !important;
+    background: var(--accent-green) !important;
+    color: var(--bg-primary) !important;
+    border-radius: var(--radius-lg) !important;
 }
 .h5p-dialogcards .h5p-card-turn-button:hover {
-    background: #2F6D36 !important;
+    background: var(--accent-green-hover) !important;
 }
 
 /* 4. Drag & Drop Customization */
 .h5p-drag-and-drop .h5p-draggable {
-    background: #ffffff !important;
+    background: var(--bg-primary) !important;
     border: 1.5px solid rgba(226, 232, 240, 0.9) !important;
-    border-radius: 8px !important;
+    border-radius: var(--radius-lg) !important;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02) !important;
 }
 
 .h5p-drag-and-drop .h5p-dropzone-correct,
 .h5p-drag-and-drop .h5p-draggable-correct {
-    border-color: #4F9447 !important;
-    background-color: #EAF1E6 !important;
-    color: #2F6D36 !important;
+    border-color: var(--accent-green) !important;
+    background-color: var(--accent-green-light) !important;
+    color: var(--accent-green-hover) !important;
 }
 
 .h5p-drag-and-drop .h5p-dropzone-incorrect,
 .h5p-drag-and-drop .h5p-draggable-incorrect {
-    border-color: #9B4D39 !important;
+    border-color: var(--tag-high) !important;
     background-color: rgba(155, 77, 57, 0.06) !important;
-    color: #9B4D39 !important;
+    color: var(--tag-high) !important;
 }
 
 /* 5. Video Player Elements & Timelines */
 .h5p-video-play-button, 
 .h5p-video-control.h5p-play {
-    color: #4F9447 !important;
+    color: var(--accent-green) !important;
 }
 
 .h5p-interactive-video .h5p-control-bar {
-    background-color: #0f172a !important;
+    background-color: var(--video-bg-dark) !important;
 }
 
 .h5p-interactive-video .h5p-slider-playbar {
-    background: #4F9447 !important;
+    background: var(--accent-green) !important;
 }
 
 .h5p-interactive-video .h5p-slider-handle {
-    background: #ffffff !important;
-    border: 2px solid #4F9447 !important;
+    background: var(--bg-primary) !important;
+    border: 2px solid var(--accent-green) !important;
 }
 
 /* 6. Image Hotspots Icons & Pulsing Effects */
 .h5p-image-hotspot-button {
-    background-color: #4F9447 !important;
-    border: 2px solid #ffffff !important;
+    background-color: var(--accent-green) !important;
+    border: 2px solid var(--bg-primary) !important;
     box-shadow: 0 4px 10px rgba(79, 148, 71, 0.4) !important;
 }
 
 .h5p-image-hotspot-button:hover {
-    background-color: #2F6D36 !important;
+    background-color: var(--accent-green-hover) !important;
 }
 
 .h5p-image-hotspots-container .h5p-image-hotspot-popup {
@@ -124,14 +124,14 @@
     backdrop-filter: blur(8px) !important;
     -webkit-backdrop-filter: blur(8px) !important;
     border: 1px solid rgba(79, 148, 71, 0.2) !important;
-    border-radius: 12px !important;
+    border-radius: var(--radius-2xl) !important;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08) !important;
 }
 
 /* 7. Message Box / Feedback Elements */
 .h5p-joubelui-message-box {
-    background-color: #EAF1E6 !important;
-    border-left: 4px solid #4F9447 !important;
-    color: #222A1A !important;
-    border-radius: 0 8px 8px 0 !important;
+    background-color: var(--accent-green-light) !important;
+    border-left: var(--spacing-xs) solid var(--accent-green) !important;
+    color: var(--text-primary) !important;
+    border-radius: 0 var(--radius-lg) var(--radius-lg) 0 !important;
 }
